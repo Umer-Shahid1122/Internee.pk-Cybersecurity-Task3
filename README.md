@@ -29,7 +29,7 @@ I developed Python scripts to handle the "Something you Have" (MFA) and "Confide
 The `integrated_security.py` script requires a valid 6-digit code before decryption.
 
 * **Physical Device Sync:** Proved the connection with **Google Authenticator**.
-  ![Mobile MFA](Screenshots/5.jpg)
+  ![Mobile MFA](Screenshots/5.png)
 * **Access Granted:** Upon entering the correct code, the system decrypted the records.
   ![Final Decryption](Screenshots/8.png)
 
